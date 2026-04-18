@@ -146,7 +146,7 @@ gantt
 
 ## 💡 Project Insights
 
-The analysis helps manufacturing managers to:
+The analysis reveals the following key insights:
 
 - 🎭 Genres: Dramas, International Movies, and Comedies are the most common genres.
 - 🚀 Explosive Growth: There was a massive spike in content added after the year 2015.
@@ -186,16 +186,13 @@ The analysis helps manufacturing managers to:
 
 ```bash
 # Clone the repository
-git clone https://github.com/mariamsayedsalem/Manufacturing-Downtime-Analysis-Forecasting.git
+git clone https://github.com/mariamsayedsalem/Netflix-Data-Analysis-Content-Trends.git
 
 # Navigate to project directory
-cd Manufacturing-Downtime-Analysis-Forecasting
-
-# Install dependencies
-pip install -r requirements.txt
+cd Netflix-Data-Analysis-Content-Trends
 
 # Run Jupyter notebooks
-jupyter notebook notebooks/
+jupyter notebook "netflix data.ipynb
 ```
 
 ---
@@ -203,7 +200,7 @@ jupyter notebook notebooks/
 ## 📁 Project Files
 
 You can access all project files, datasets, and notebooks here:  
-🔗 **[GitHub Repository](https://github.com/mariamsayedsalem/Manufacturing-Downtime-Analysis-Forecasting)**
+🔗 **[GitHub Repository](https://github.com/mariamsayedsalem/Netflix-Data-Analysis-Content-Trends)**
 
 ---
 
@@ -238,4 +235,4 @@ If you would like to collaborate, discuss data projects, or professional opportu
 If you found this project useful, please consider giving it a star on GitHub!
 
 ---
-**© 2026 Manufacturing Downtime Analysis Team. All Rights Reserved.**
+**© 2026 Netflix Data Analysis Team. All Rights Reserved.**
