@@ -159,10 +159,10 @@ The analysis reveals the following key insights:
 
 > Metrics used to measure project success:
 
--✅ Data Quality: 100% of duplicate rows removed and dates standardized.
--✅ Code Efficiency: Clean, commented, and reproducible Python notebook.
--✅ Insight Clarity: Clear visualizations answering all business questions.
--✅ Documentation Completeness: Comprehensive README and project structure
+- ✅ Data Quality: 100% of duplicate rows removed and dates standardized.
+- ✅ Code Efficiency: Clean, commented, and reproducible Python notebook.
+- ✅ Insight Clarity: Clear visualizations answering all business questions.
+- ✅ Documentation Completeness: Comprehensive README and project structure
 
 ---
 
